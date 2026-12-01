@@ -1,5 +1,19 @@
 [
   {
+    "id": "item-1796157590757",
+    "type": "movie",
+    "title": "Resident Evil: Noche Cero",
+    "category": "Terror",
+    "year": "2026",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnvt66_RB1g-n8p4YexxjBb1jplwGzq6ZkzZLZqXorM6OIEpxv-vPtTUR&s=10",
+    "backdrop": "https://ventanapublica.com/wp-content/uploads/2026/09/1789749680703.webp",
+    "description": "Bryan, un repartidor de medicamentos, se dirige al Hospital General de Raccoon City para entregar un pedido. Sin embargo, lo que debería ser solo otra entrega más en una noche nevada se convierte en una carrera desesperada por la supervivencia cuando unas extrañas criaturas aparecen en la ciudad.",
+    "featured": true,
+    "releaseAt": "",
+    "url": "https://drive.google.com/file/d/1-gaBPsPEd2jeSMstRAzidQd6FLvJi9cn/view?usp=sharing",
+    "sourceType": "drive"
+  },
+  {
     "id": "item-1796157350989",
     "type": "movie",
     "title": "Emboscada salvaje",
