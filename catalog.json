@@ -1,5 +1,30 @@
 [
   {
+    "id": "item-1796162574784",
+    "type": "anime",
+    "title": "Star Wars Visions",
+    "category": "accion",
+    "year": "2021",
+    "poster": "https://image.tmdb.org/t/p/original/iVSuIqEiLzOd8rnEsYehqzfvPOq.jpg",
+    "backdrop": "https://i.blogs.es/189b84/star/1366_2000.jpg",
+    "description": "•  Sigue a un viajero solitario conocido como el Ronin, un antiguo Sith que ahora caza a otros usuarios del Lado Oscuro, mientras enfrenta a una misteriosa duelista en un pueblo remoto.",
+    "featured": true,
+    "releaseAt": "",
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Episodio 1",
+            "url": "https://drive.google.com/file/d/1yNCnb49xdeJJGIoLkncAHdwxjgn95Dy1/view?usp=sharing",
+            "sourceType": "drive"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "item-1796157590757",
     "type": "movie",
     "title": "Resident Evil: Noche Cero",
