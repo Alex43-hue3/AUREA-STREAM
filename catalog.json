@@ -1,5 +1,48 @@
 [
   {
+    "id": "item-1796243552598",
+    "type": "series",
+    "title": "Malcolm in the Middle: La vida sigue siendo injusta",
+    "category": "Comedia",
+    "year": "2026",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl9Zf721DaTW-uxRmvHxLI_JdZPX8qNtSPJpVbuySrgA&s",
+    "backdrop": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHrx267gXXx9aaU9f7cBI1JBbMZwjrj1pgupuKq1aRRg&s=10",
+    "description": "Malcolm in the Middle: Life's Still Unfair​ es una miniserie de comedia estadounidense creada por Linwood Boomer para Hulu y Hulu en Disney+. Se trata de un revival de la serie Malcolm in the Middle, producida por Satin City Productions, Regency Television y 20th Television.",
+    "featured": true,
+    "releaseAt": "",
+    "seasons": [
+      {
+        "seasonNumber": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Episodio 1",
+            "url": "https://drive.google.com/file/d/1zN0656Vb0ZAZEejL8lBcGDOinShlnfZI/view?usp=sharing",
+            "sourceType": "drive"
+          },
+          {
+            "number": 2,
+            "title": "Episodio 2",
+            "url": "https://drive.google.com/file/d/1WtvKWN0a1zn1QbicbE7sqmRGNP9T2kmS/view?usp=sharing",
+            "sourceType": "drive"
+          },
+          {
+            "number": 3,
+            "title": "Episodio 3",
+            "url": "https://drive.google.com/file/d/1guHiMOCXK5a-CFnT1Zq9YCP1h14qxb5l/view?usp=sharing",
+            "sourceType": "drive"
+          },
+          {
+            "number": 4,
+            "title": "Episodio 4",
+            "url": "https://drive.google.com/file/d/1uu4vAth1jFTwCTDK4MigRY927HxbxSJl/view?usp=sharing",
+            "sourceType": "drive"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "item-1796242945726",
     "type": "movie",
     "title": "La odisea",
